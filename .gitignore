@@ -1,0 +1,8 @@
+facetrack_env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.deepface/
+face_dataset/
+*.db
