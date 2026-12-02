@@ -104,9 +104,8 @@ SQLite is used to store attendance records. The face dataset is created locally 
 
 ## Author
 
-**Ayush Kumar**
+**Ark Bajpai**
 
-BCA Student
 
 Medi-Caps University, Indore
 
